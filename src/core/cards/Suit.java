@@ -1,0 +1,5 @@
+package core.cards;
+
+public enum Suit {
+    CLUBS, DIAMONDS, HEARTS, SPADES
+}
